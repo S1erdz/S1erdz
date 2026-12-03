@@ -6,7 +6,7 @@
 
 <samp>╭────────────────────────────────────────────────────────────╮</samp>
 <br />
-<samp>│ &nbsp; WONZY &nbsp;·&nbsp; SOFTWARE CREATOR &nbsp;·&nbsp; ALWAYS BUILDING &nbsp; │</samp>
+<samp>│ &nbsp; NRV - S1 &nbsp;·&nbsp; SOFTWARE CREATOR &nbsp;·&nbsp; ALWAYS BUILDING &nbsp; │</samp>
 <br />
 <samp>╰────────────────────────────────────────────────────────────╯</samp>
 
@@ -17,7 +17,7 @@
 
 <br /><br />
 
-### `> Olá, eu sou o Wonzy.`
+### `> Olá, eu sou NRV - S1.`
 
 <p>
   Crio softwares e experiências digitais com curiosidade, imaginação<br />
@@ -33,3 +33,4 @@
 <sub>Construindo o que ainda não existe.</sub>
 
 </div>
+
