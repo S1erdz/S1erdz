@@ -1,37 +1,7 @@
-<div align="center">
+<img src="assets/assinatura.svg" width="100%" alt="NRV - S1, criador de software. Uma fita de metal preto com borda laranja acompanha a assinatura." />
 
-<img src="assets/nrv-s1-banner.png" alt="NRV - S1 · Software Creator · System Online" width="100%" />
+### Por trás da interface
 
-<br />
+Gosto de abrir uma ferramenta e entender como ela funciona. Quando crio software, presto atenção nos dois lados da tela — no código que faz tudo rodar e nos detalhes que tornam o uso mais simples.
 
-<samp>╭────────────────────────────────────────────────────────────╮</samp>
-<br />
-<samp>│ &nbsp; BUILDING IDEAS INTO DIGITAL EXPERIENCES &nbsp; │</samp>
-<br />
-<samp>╰────────────────────────────────────────────────────────────╯</samp>
-
-<br /><br />
-
-<img src="https://img.shields.io/badge/STATUS-ONLINE-ff7417?style=for-the-badge&labelColor=0b0b10" alt="Status online" />
-<img src="https://img.shields.io/badge/MODE-CREATION-ff7417?style=for-the-badge&labelColor=0b0b10" alt="Modo criação" />
-
-<br /><br />
-
-### `> Olá, eu sou NRV - S1.`
-
-<p>
-  Criador de softwares e experiências digitais.<br />
-  Transformando ideias em ferramentas, uma linha de cada vez.
-</p>
-
-<br />
-
-<samp>DESIGN&nbsp; ◇ &nbsp;CODE&nbsp; ◇ &nbsp;CREATE&nbsp; ◇ &nbsp;REPEAT</samp>
-
-<br /><br />
-
-<sub>Construindo o que ainda não existe.</sub>
-
-</div>
-
-
+<img src="assets/materia.svg" width="100%" alt="Luz laranja atravessa uma lâmina de acrílico entre dobras de metal preto." />
